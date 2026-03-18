@@ -1,0 +1,30 @@
+{
+    "name": "agenticmorf/laravel-ai-cost-tracking",
+    "description": "AI cost tracking for laravel/ai with LiteLLM parity and FluxUI spend dashboard",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "laravel/ai": "^0.2",
+        "laravel/framework": "^11.0|^12.0",
+        "agenticmorf/laravel-ai-model-manager": "*"
+    },
+    "suggest": {
+        "livewire/flux": "For SpendTracker and PricingCalculator UI",
+        "laravel/reverb": "For real-time spend updates",
+        "keepsuit/laravel-opentelemetry": "For tracing gateway calls"
+    },
+    "autoload": {
+        "psr-4": {
+            "AgenticMorf\\AiCostTracking\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AgenticMorf\\AiCostTracking\\AiCostTrackingServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
