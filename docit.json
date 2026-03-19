@@ -1,0 +1,12 @@
+{
+  "order": ["index", "installation", "configuration", "usage"],
+  "labels": {
+    "index": "Guide",
+    "installation": "Installation",
+    "configuration": "Configuration",
+    "usage": "Usage"
+  },
+  "siteName": "Laravel AI Cost Tracking",
+  "githubUrl": "https://github.com/AgenticMorf/laravel-ai-cost-tracking",
+  "editBaseUrl": "https://github.com/AgenticMorf/laravel-ai-cost-tracking/edit/main"
+}
